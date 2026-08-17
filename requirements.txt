@@ -18,3 +18,4 @@ torch==2.4.1
 # Training logs and notebook utilities used by the experiment
 tensorboard==2.11.2
 tqdm==4.67.1
+notebook==6.5.7
